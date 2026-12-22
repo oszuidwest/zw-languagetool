@@ -1,0 +1,44 @@
+/* LanguageTool: the rows in the sidebar and the marks in the text. */
+.ltc-sidebar .components-notice {
+	margin: 0 0 12px;
+}
+
+.ltc-sidebar .ltc-row + .ltc-row {
+	margin-top: 12px;
+	padding-top: 12px;
+	border-top: 1px solid #f0f0f0;
+}
+
+.ltc-sidebar .ltc-times,
+.ltc-sidebar .ltc-message,
+.ltc-sidebar .ltc-time {
+	color: #757575;
+}
+
+/* More specific than the editor rule that sets the top margin of sidebar paragraphs to 0. */
+.ltc-sidebar .components-panel__body p.ltc-time {
+	margin-top: 12px;
+}
+
+.ltc-sidebar .ltc-message {
+	margin: 4px 0 0;
+}
+
+.ltc-sidebar .ltc-add {
+	margin-top: 8px;
+}
+
+.ltc-sidebar .ltc-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 8px;
+	margin-top: 8px;
+}
+
+mark.annotation-text-languagetool {
+	background: none;
+	color: inherit;
+	text-decoration: underline wavy #cc1818;
+	text-decoration-skip-ink: none;
+	text-underline-offset: 3px;
+}

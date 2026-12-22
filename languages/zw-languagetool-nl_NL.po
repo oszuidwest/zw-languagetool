@@ -1,0 +1,218 @@
+# Copyright (C) 2026 Streekomroep ZuidWest
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Last-Translator: Streekomroep ZuidWest\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-22 12:45+0100\n"
+"POT-Creation-Date: 2026-12-22T11:40:08+00:00\n"
+"Project-Id-Version: ZuidWest LanguageTool 0.0.1\n"
+"Report-Msgid-Bugs-To: https://github.com/oszuidwest/zw-languagetool/issues\n"
+"X-Domain: zw-languagetool\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: zw-languagetool.php:3
+msgid "ZuidWest LanguageTool"
+msgstr "ZuidWest LanguageTool"
+
+#. Plugin URI of the plugin
+#: zw-languagetool.php:4
+msgid "https://github.com/oszuidwest/zw-languagetool"
+msgstr "https://github.com/oszuidwest/zw-languagetool"
+
+#. Description of the plugin
+#: zw-languagetool.php:5
+msgid "Checks spelling and grammar with LanguageTool in the block editor."
+msgstr "Controleert spelling en grammatica met LanguageTool in de blokeditor."
+
+#. Author of the plugin
+#: zw-languagetool.php:9
+msgid "Streekomroep ZuidWest"
+msgstr "Streekomroep ZuidWest"
+
+#: src/Plugin.php:116
+msgid "Spelling"
+msgstr "Spelling"
+
+#: src/Plugin.php:117
+msgid "Grammar"
+msgstr "Grammatica"
+
+#: src/Plugin.php:118
+msgid "Punctuation"
+msgstr "Leestekens"
+
+#: src/Plugin.php:119
+msgid "Style"
+msgstr "Stijl"
+
+#: src/Plugin.php:120
+msgid "Repetition"
+msgstr "Herhaling"
+
+#: src/Plugin.php:121
+msgid "Spacing"
+msgstr "Spaties"
+
+#: src/Plugin.php:122
+msgid "Inconsistency"
+msgstr "Inconsistentie"
+
+#: src/Plugin.php:123
+msgid "Tone"
+msgstr "Toon"
+
+#: src/Plugin.php:124
+msgid "Regional spelling"
+msgstr "Regionale schrijfwijze"
+
+#: src/Plugin.php:125
+msgid "Other"
+msgstr "Overig"
+
+#: src/Plugin.php:127
+msgid "Checks the spelling and grammar of this post."
+msgstr "Controleert de spelling en grammatica van dit bericht."
+
+#: src/Plugin.php:128
+msgid "This post has no text yet."
+msgstr "Dit bericht bevat nog geen tekst."
+
+#: src/Plugin.php:129
+msgid "No text found to check."
+msgstr "Er is geen tekst gevonden om te controleren."
+
+#: src/Plugin.php:130
+msgid "Too many checks in a row. Try again in a minute."
+msgstr "Te veel controles achter elkaar. Probeer het over een minuut opnieuw."
+
+#. translators: %d: HTTP status code.
+#: src/Plugin.php:132
+#, php-format
+msgid "LanguageTool returned an error (%d)."
+msgstr "LanguageTool gaf een fout (%d)."
+
+#: src/Plugin.php:133
+msgid "The text changed during the check. Check again."
+msgstr "De tekst is tijdens de controle gewijzigd. Controleer opnieuw."
+
+#: src/Plugin.php:134
+msgid "LanguageTool cannot be reached. Check your internet connection."
+msgstr "LanguageTool is niet bereikbaar. Controleer je internetverbinding."
+
+#: src/Plugin.php:135
+msgid "No issues found."
+msgstr "Geen meldingen gevonden."
+
+#: src/Plugin.php:136
+msgid "Not every issue could be shown or fixed. Fix it yourself or check again."
+msgstr "Niet elke melding kon worden aangewezen of verbeterd. Pas het zelf aan of controleer opnieuw."
+
+#. translators: %s: language name.
+#: src/Plugin.php:138
+#, php-format
+msgid "Text recognised as %s. The check used that language."
+msgstr "Tekst herkend als %s. De controle is in die taal uitgevoerd."
+
+#: src/Plugin.php:139
+msgid "The word was not added to the word list. Try again."
+msgstr "Het woord is niet op de woordenlijst gezet. Probeer het opnieuw."
+
+#: src/Plugin.php:140
+msgid "Checking…"
+msgstr "Bezig met controleren…"
+
+#: src/Plugin.php:141
+msgid "Check text"
+msgstr "Tekst controleren"
+
+#: src/Plugin.php:142
+msgid "Check again"
+msgstr "Opnieuw controleren"
+
+#. translators: %s: time of day.
+#: src/Plugin.php:144
+#, php-format
+msgid "Last checked at %s."
+msgstr "Laatst gecontroleerd om %s."
+
+#. translators: %s: the word.
+#: src/Plugin.php:146
+#, php-format
+msgid "Show “%s” in the text"
+msgstr "Toon ‘%s’ in de tekst"
+
+#. translators: 1: the word, 2: the suggestion.
+#: src/Plugin.php:148
+#, php-format
+msgid "Replace “%1$s” with “%2$s”"
+msgstr "Vervang ‘%1$s’ door ‘%2$s’"
+
+#: src/Plugin.php:149
+msgid "Remove"
+msgstr "Verwijderen"
+
+#: src/Plugin.php:150
+msgid "Ignore"
+msgstr "Negeren"
+
+#: src/Plugin.php:151
+msgid "Add to word list"
+msgstr "Toevoegen aan woordenlijst"
+
+#: src/Plugin.php:152
+msgid "1 space"
+msgstr "1 spatie"
+
+#. translators: %d: number of spaces, 2 or more.
+#: src/Plugin.php:154
+#, php-format
+msgid "%d spaces"
+msgstr "%d spaties"
+
+#: src/Plugin.php:176
+msgid "Add a word to the word list"
+msgstr "Woord op de woordenlijst zetten"
+
+#: src/Plugin.php:177
+msgid "Adds a word to the shared LanguageTool word list, so it is no longer reported as a spelling mistake."
+msgstr "Zet een woord op de gedeelde woordenlijst van LanguageTool, zodat het niet meer als spelfout wordt gemeld."
+
+#: src/Plugin.php:185
+msgid "One word, without spaces or HTML."
+msgstr "Eén woord, zonder spaties of HTML."
+
+#: src/Plugin.php:224
+#: src/Plugin.php:235
+msgid "Show on"
+msgstr "Tonen bij"
+
+#: src/Plugin.php:225
+msgid "Pin icon"
+msgstr "Icoon vastzetten"
+
+#: src/Plugin.php:226
+msgid "Word list"
+msgstr "Woordenlijst"
+
+#: src/Plugin.php:245
+msgid "Only when the post opens in the block editor."
+msgstr "Alleen als het bericht in de blokeditor opent."
+
+#: src/Plugin.php:257
+msgid "Always show the LanguageTool icon in the editor toolbar"
+msgstr "Het LanguageTool-icoon altijd in de werkbalk van de editor tonen"
+
+#: src/Plugin.php:258
+msgid "Editors can then no longer unpin it. A change applies the next time the editor opens."
+msgstr "Redacteuren kunnen het dan niet meer losmaken. Een wijziging geldt vanaf de volgende keer dat de editor opent."
+
+#: src/Plugin.php:271
+msgid "Words LanguageTool never reports as a spelling mistake, one per line. Editors add them from the sidebar."
+msgstr "Woorden die LanguageTool nooit als spelfout meldt, één per regel. Redacteuren zetten ze erbij vanuit de zijbalk."

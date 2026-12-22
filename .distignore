@@ -1,0 +1,7 @@
+# Development files the shared release workflow does not exclude itself.
+/.nvmrc
+/.wp-env.json
+/phpstan.neon.dist
+/phpunit.xml.dist
+/tests/
+/vendor/
