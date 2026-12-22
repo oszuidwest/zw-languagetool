@@ -16,6 +16,10 @@ Settings > Writing has a LanguageTool section:
 
 Deleting the plugin removes these settings, the word list included.
 
+## Updates
+
+New releases show up on the Plugins screen like any other update. WordPress reads them from the `zw-languagetool.json` file the release workflow attaches to each GitHub release, and only offers a release whose WordPress and PHP minimums the site meets.
+
 ## Requirements
 
 WordPress 7.2 and PHP 8.4. The browser of the editor needs to reach api.languagetool.org.

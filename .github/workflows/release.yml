@@ -20,3 +20,35 @@ jobs:
       force: ${{ inputs.force }}
     permissions:
       contents: write
+
+  # The updater reads this file from the latest release (src/Updater.php).
+  manifest:
+    needs: release
+    if: needs.release.outputs.released == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.release.outputs.version }}
+          persist-credentials: false
+
+      - name: Attach the update manifest
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ needs.release.outputs.version }}
+        run: |
+          header() { sed -En "s/^ \* $1: +([0-9.]+)\$/\1/p" zw-languagetool.php; }
+          WP="$(header 'Requires at least')" PHP="$(header 'Requires PHP')"
+          # Core takes an empty minimum to mean every site is compatible.
+          : "${WP:?no Requires at least header}" "${PHP:?no Requires PHP header}"
+          jq -n --arg v "$VERSION" --arg wp "$WP" --arg php "$PHP" \
+            --arg r "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases" '{
+              name: "ZuidWest LanguageTool", slug: "zw-languagetool", version: $v,
+              requires: $wp, requires_php: $php,
+              package: "\($r)/download/\($v)/zw-languagetool-\($v).zip",
+              sections: {changelog: "<a href=\"\($r)/tag/\($v)\">Release notes</a>"}
+            } | .download_link = .package' > zw-languagetool.json
+          gh release upload "$VERSION" zw-languagetool.json --repo "$GITHUB_REPOSITORY"
